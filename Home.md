@@ -1,0 +1,3 @@
+![Slayer's Beasts](https://cdn.modrinth.com/data/wveGP7nW/images/59ecef7438a8310112e88840504f941263460db4.png)
+
+Welcome to the **Slayer's Beasts** wiki! This mod adds a variety of real & fantasy mobs to the modded minecraft experience as well as over 20 new biomes to explore (with more yet to come). Slayer's Beasts aims to add a degree of challenge to the game with some harder mobs & bosses, while attempting to integrate these features seamlessly with the vanilla game. When this mod has reached a more complete stage I may migrate biomes and other world generation features to a separate mod.
